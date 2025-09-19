@@ -1,0 +1,179 @@
+ @font-face {
+  font-family: Figtree;
+  src: url(assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+:root {
+  --clr-Yellow: hsl(47, 88%, 63%);
+  --clr-White:  hsl(0, 0%, 100%);
+  --clr-Grey: hsl(0, 0%, 42%); 
+  --clr-Black: hsl(0, 0%, 7%);
+  
+  --ff-main: "figtree", sans-serif;
+  --fs-main: 16px;
+  --fw--500: 600;
+  --fw--800: 800;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:var(--clr-Yellow);
+    font-family: var(--ff-main);
+}
+
+/* General layout */
+
+.blog-card{
+    width: 100%;
+    height: 100%;
+    display: grid; 
+    justify-content: center;
+    align-items: center;
+}
+ 
+.card-thumbnail{
+    background-color: var(--clr-White);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 10px 0 10px solid var(--clr-Black);box-shadow: 10px 10px 0px var(--clr-Black);
+    border: 1px solid var(--clr-Black);
+    margin: 10%;
+}
+.frame{
+    border-radius: 10px;
+    width: 100%;
+}
+.blog{
+    padding: 8px 0;
+}
+
+.blog-category{
+    display: inline-block;
+    background-color:var(--clr-Yellow);
+    border: none;
+    padding: 0.2rem 0.5rem;
+    font-weight: var(--fw--800);
+    border-radius: 3px;
+}
+
+.blog-publish-date{
+    font-size: var(--fs-main);
+    color: var(--clr-Black);
+}
+
+.blog-title{
+    color: var(--clr-Black);
+    font-weight: var(--fw--800);
+}
+
+.blog-title:hover{
+    color: var(--clr-Yellow);
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.card-description{
+    color: var(--clr-Grey);
+    font-size: var(--fs-main);
+    line-height: 1.5rem;
+}
+
+/*--- style layout  */
+.blog-author{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.author-img{
+    width: 13%;
+}
+.author-name{
+    color: var(--clr-Black);
+    font-weight: var(--fw--800);
+}
+
+/* footer */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}   
+@media(max-width: 300px){
+    .blog-category{
+        font-size: 0.75rem;
+        text-align: center;
+    }
+    .blog-publish-date{
+        font-size: 15px;
+        text-align: center;
+    }
+    .blog-title{
+        font-size: 0.75rem;
+        text-align: center;
+    }
+    .card-description{
+        font-size: 16px;
+        line-height: 20px;
+        letter-spacing: -1px;
+        text-align: center;
+    }
+    .blog-author{
+        display: grid;
+        justify-content: center;
+        align-content: center;
+        margin:  0 auto;
+        text-align: center;
+    }
+    .author-img{
+        width: 30px;
+        margin:  0 auto;
+    }
+    .author-name{
+        font-size: 11px;
+    }
+}
+@media(max-width: 200px){
+    .blog-category{
+        font-size: 0.55rem;
+        text-align: center;
+    }
+    .blog-publish-date{
+        font-size: 15px;
+        text-align: center;
+    }
+    .blog-title{
+        font-size: 0.7rem;
+        text-align: center;
+    }
+    .card-description{
+        font-size: 15px;
+        line-height: 20px;
+        letter-spacing: -1px;
+        text-align: center;
+    }
+    .blog-author{
+        display: grid;
+        justify-content: center;
+        align-content: center;
+        margin:  0 auto;
+        text-align: center;
+    }
+    .author-img{
+        width: 30px;
+        margin:  0 auto;
+    }
+    .author-name{
+        font-size: 8px;
+    }
+    .blog-thumbnail{
+        margin: 1rem;
+    }
+}
